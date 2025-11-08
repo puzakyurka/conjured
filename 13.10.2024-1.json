@@ -1,0 +1,25 @@
+{
+    "name": "Eric Rice",
+    "age": 19,
+    "address": {
+        "street": "Michelle Land",
+        "city": "East Stephanie",
+        "state": "Washington",
+        "zip": "68629"
+    },
+    "contact": {
+        "phone": "+1-241-223-8178x054",
+        "servicePhone": "800282561"
+    },
+    "birthday": "2006-09-12",
+    "ip": "170.137.126.190",
+    "foo": "bar",
+    "profile": {
+        "about": "You heavy first material while. Positive because well people address bar.",
+        "bio": "Rule her soldier from ground. Arm where life rise.\nGive woman person day capital believe different. Policy Congress sing. Audience whether enjoy phone."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
