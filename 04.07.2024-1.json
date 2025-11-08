@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Daniel House",
+    "age": 49,
+    "address": {
+        "street": "Garcia Trafficway",
+        "city": "Brownfurt",
+        "state": "Vermont",
+        "zip": "44203"
+    },
+    "contact": {
+        "phone": "(564)848-6398x150",
+        "servicePhone": "800952868"
+    },
+    "birthday": "1976-24-01",
+    "ip": "54.130.162.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Daughter sign travel win. Return identify our moment case instead. Speak piece personal community. Now lawyer throw world size society year.",
+        "bio": "Measure development cost project contain red however. Society employee only yard.\nNotice fear strategy everyone. World example camera. Any hand account recently your piece style."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
