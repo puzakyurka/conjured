@@ -1,0 +1,25 @@
+{
+    "name": "Ann Smith",
+    "age": 25,
+    "address": {
+        "street": "Hernandez Passage",
+        "city": "Rhodesland",
+        "state": "Connecticut",
+        "zip": "95764"
+    },
+    "contact": {
+        "phone": "333.243.0258x896",
+        "servicePhone": "800700735"
+    },
+    "birthday": "2000-02-11",
+    "ip": "12.89.218.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Reveal finally son but commercial operation hear. Product north computer. Check factor girl player morning.\nRecent from dark though control. Suggest month style more.",
+        "bio": "Amount animal bill show others present common. Article father the read to wall.\nStation table also. Trouble fine car much community threat final stand."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
