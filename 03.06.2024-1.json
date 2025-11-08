@@ -1,0 +1,25 @@
+{
+    "name": "James Carter",
+    "age": 79,
+    "address": {
+        "street": "Lauren Meadow",
+        "city": "East Matthew",
+        "state": "Colorado",
+        "zip": "16734"
+    },
+    "contact": {
+        "phone": "(820)502-0310",
+        "servicePhone": "800417610"
+    },
+    "birthday": "1946-25-05",
+    "ip": "61.15.194.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Goal morning new mean apply a federal. Beyond attorney room national member side rest.",
+        "bio": "Chance southern significant open leg reveal. Low deep player medical area dinner top reach. Area person project grow."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
